@@ -1,0 +1,317 @@
+@font-face {
+   font-family: 'texte';
+   src: url("accueil/polices/texte.ttf");
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+body{
+	background-color: #231B2E;
+}
+a{
+	text-decoration: none;
+	color: #CBA97A;	
+}
+
+#menu{
+	position: fixed;
+	background-color: #CBA97A;
+	background-size: 100%;
+	border: 0.2vw solid #6F4726;
+	top: 0%;
+	right: 0%;
+	left: 0%;
+	height: 4vw;
+	z-index: 20;
+}
+#menu ul li{
+	display: inline-block;
+	vertical-align: middle;
+}
+#menu ul li a{
+	color: #46365C;
+	text-decoration: none;
+	font-size: 2vw;
+	font-family: 'texte';
+}
+#menu ul li a:hover{
+	color: #6F4726;
+}
+
+.c_i{
+	margin-left: -3vw;
+}
+.asso{
+	margin-left: 26vw;
+	margin-right: 26vw;
+}
+
+#titre_principal{
+	margin-top: 5vw;
+	margin-bottom: 2vw;
+	font-size: 20vw;
+	font-family: 'texte';
+	color: #CBA97A;
+	text-shadow:
+	5px 0 0 #6F4726,
+	0 5px 0 #6F4726,
+	0 -5px 0 #6F4726,
+	-5px 0 0 #6F4726,
+	5px 5px 0 #6F4726,
+	5px -5px 0 #6F4726,
+	-5px 5px 0 #6F4726,
+	-5px -5px 0 #6F4726;
+}
+.logo{
+	margin-top: 10vw;
+	width: 75vw;
+	vertical-align: middle;
+	margin-bottom: 5vw;
+}
+
+.k_u{
+	margin-top: 5vw;
+	height: auto;
+	width: 50vw;
+}
+.membre{
+	margin-top: 5vw;
+	height: auto;
+	width: 35vw;
+}
+
+#jeux{
+	background-image: url(katelo/images/fond_logo.png);
+	background-size: cover;
+    width:90vw;
+    height: 310vw;
+	z-index: -1;
+}
+
+.lidv_link{
+	background-image: url(katelo/jeux/LIDV/images/interfaces/Logo.png);
+	background-size: cover;
+	background-position: center;
+    display:inline-block;
+    position: absolute;
+    margin-top: -302.5vw;
+    margin-left: -37.5vw;
+    width: 75vw;
+    height: 38.5vw;
+}
+.lpdd_link{
+	background-image: url(katelo/jeux/LPDD/images/interfaces/Logo.png);
+	background-size: cover;
+	background-position: center;
+    display:inline-block;
+    position: absolute;
+    margin-top: -258.75vw;
+    margin-left: -37.5vw;
+    width: 75vw;
+    height: 37.75vw;
+}
+.lcdc_link{
+	background-image: url(katelo/jeux/LCDC/images/interfaces/Logo.png);
+	background-size: cover;
+	background-position: center;
+    display:inline-block;
+    position: absolute;
+    margin-top: -215.75vw;
+    margin-left: -37.5vw;
+    width: 75vw;
+    height: 36vw;
+}
+.jap{
+    writing-mode: vertical-rl;
+	text-orientation: upright;
+	margin-top: 10%;
+	font-size: 150%;
+	font-family: 'texte';
+	color: #CBA97A;
+	text-shadow:
+	2px 0 0 #6F4726,
+	0 2px 0 #6F4726,
+	0 -2px 0 #6F4726,
+	-2px 0 0 #6F4726,
+	2px 2px 0 #6F4726,
+	2px -2px 0 #6F4726,
+	-2px 2px 0 #6F4726,
+	-2px -2px 0 #6F4726;
+}
+.lfdm_link{
+	background-image: url(katelo/jeux/LFDM/images/interfaces/Logo.png);
+	background-size: cover;
+	background-position: center;
+    display:inline-block;
+    position: absolute;
+    margin-top: -174.25vw;
+    margin-left: -37.5vw;
+    width: 75vw;
+    height: 39.75vw;
+}
+.lsdm_link{
+	background-image: url(katelo/jeux/LSDM/images/interfaces/Logo.png);
+	background-size: cover;
+	background-position: center;
+    display:inline-block;
+    position: absolute;
+    margin-top: -129.25vw;
+    margin-left: -37.5vw;
+    width: 75vw;
+    height: 37.5vw;
+}
+.ledv_link{
+	background-image: url(katelo/jeux/LEDV/images/interfaces/Logo.png);
+	background-size: cover;
+	background-position: center;
+    display:inline-block;
+    position: absolute;
+    margin-top: -86.25vw;
+    margin-left: -37.5vw;
+    width: 75vw;
+    height: 38.5vw;
+}
+.ogham{
+    writing-mode: vertical-rl;
+	text-orientation: mixed;
+	margin-top: 10%;
+	font-size: 150%;
+	font-family: 'texte';
+	color: #CBA97A;
+	text-shadow:
+	2px 0 0 #6F4726,
+	0 2px 0 #6F4726,
+	0 -2px 0 #6F4726,
+	-2px 0 0 #6F4726,
+	2px 2px 0 #6F4726,
+	2px -2px 0 #6F4726,
+	-2px 2px 0 #6F4726,
+	-2px -2px 0 #6F4726;
+}
+.lfdp_link{
+	background-image: url(katelo/jeux/LFDP/images/interfaces/Logo.png);
+	background-size: cover;
+	background-position: center;
+    display:inline-block;
+    position: absolute;
+    margin-top: -42.5vw;
+    margin-left: -37.5vw;
+    width: 75vw;
+    height: 35vw;
+}
+
+#sortir{
+	margin-top: 10vw;
+	position: relative;
+	z-index: 3;
+	height: auto;
+	width: 10%;
+}
+#sortir:hover{
+	filter: brightness(90%);
+}
+
+.titre{
+	font-size: 300%;
+	font-family: 'texte';
+	color: #46365C;
+	text-shadow:
+	1.5px 0 0 #6F4726,
+	0 1.5px 0 #6F4726,
+	0 -1.5px 0 #6F4726,
+	-1.5px 0 0 #6F4726,
+	1.5px 1.5px 0 #6F4726,
+	1.5px -1.5px 0 #6F4726,
+	-1.5px 1.5px 0 #6F4726,
+	-1.5px -1.5px 0 #6F4726;
+}
+u{
+	font-size: 150%;
+	font-family: 'texte';
+	color: #46365C;
+	text-shadow:
+	1.5px 0 0 #6F4726,
+	0 1.5px 0 #6F4726,
+	0 -1.5px 0 #6F4726,
+	-1.5px 0 0 #6F4726,
+	1.5px 1.5px 0 #6F4726,
+	1.5px -1.5px 0 #6F4726,
+	-1.5px 1.5px 0 #6F4726,
+	-1.5px -1.5px 0 #6F4726;
+}
+.texte{
+	margin-top: 10%;
+	font-size: 150%;
+	font-family: 'texte';
+	color: #CBA97A;
+	text-shadow:
+	2px 0 0 #6F4726,
+	0 2px 0 #6F4726,
+	0 -2px 0 #6F4726,
+	-2px 0 0 #6F4726,
+	2px 2px 0 #6F4726,
+	2px -2px 0 #6F4726,
+	-2px 2px 0 #6F4726,
+	-2px -2px 0 #6F4726;
+}
+.texte2{
+	font-size: 150%;
+	font-family: 'texte';
+	color: #CBA97A;
+	text-shadow:
+	2px 0 0 #6F4726,
+	0 2px 0 #6F4726,
+	0 -2px 0 #6F4726,
+	-2px 0 0 #6F4726,
+	2px 2px 0 #6F4726,
+	2px -2px 0 #6F4726,
+	-2px 2px 0 #6F4726,
+	-2px -2px 0 #6F4726;
+}
+
+.onglets{
+	margin-top: 7.5%;
+	overflow: hidden;
+  	border: none;
+ 	background-color: transparent;
+}
+.onglets button{
+  	float: left;
+  	border: 2px solid #6F4726;
+  	background-color: #CBA97A;
+  	outline: none;
+  	cursor: pointer;
+  	transition: 0.3s;
+  	height: 500%;
+  	filter: brightness(80%);
+}
+.onglets button.active{
+	filter: brightness(100%);
+}
+.onglets button:hover{
+	opacity: 90%;
+}
+.contenu{
+	display: none;
+  	padding: 6px 12px;
+  	border: none;
+  	text-align: justify;
+}
+br{
+	margin-top: -5%;
+}
+
+.LSDM_logo{
+	margin-top: 5vw;
+	width: 50vw;
+	vertical-align: top;
+}
+
+.galerie{
+	height: 10em;
+}
+
+audio{
+ vertical-align: middle;
+}

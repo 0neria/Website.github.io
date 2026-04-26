@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Onéria - L'association</title>
+		<meta charset="utf-8">
+		<link rel="stylesheet" href="../style.css">
+		<link rel="icon" type="image/png" href="../katelo/images/logo.png"/>
+	</head>
+	<body>
+		<center>
+			<div id="menu">
+				<ul>
+					<li><a class="c_i" href="identification.html">Connexion | Inscription</a></li>
+					<li><a class="asso" href="equipe.html">L'association</a></li>
+					<li><a class="ctc" href="contacter.html">Nous contacter</a></li>
+				</ul>
+			</div>
+
+			<div class="onglets">
+				<button class="ctg" onclick="openCity(event, 's_a')" id="auto" >
+					<h2 class="titre">La structure administrative</h2>
+				</button>
+				<button class="ctg" onclick="openCity(event, 'eqp')">
+					<h2 class="titre">L'équipe</h2>
+				</button>
+				<button class="ctg" onclick="openCity(event, 'emp')">
+					<h2 class="titre">Le Membre du mois</h2>
+				</button>
+			</div>
+
+			<div id="s_a" class="contenu">
+				<br><p class="texte2">Onéria est une association organisée en une équipe de créateurs bénévoles servant un but commun : mettre sur pied un jeu vidéo.
+				<br><p class="texte2">Chaque membre est attribué à un ou plusieurs rôles, et sont eux mêmes sous la tutelle d'un directeur dirigeant un pôle spécifique.
+				<br><p class="texte2">Onéria divise ses activités en trois catégories dirigées par une Directrice Artistique, un Directeur Technique, et un Directeur Son.
+				<br><p class="texte2">Les membres de l'association travaillent ensuite individuellement ou en groupe selon leur désire, mais toujours dans un but commun.</p>
+			</div>
+			<div id="eqp" class="contenu">
+				<br><p class="texte2"><u>Président :</u> Monkam Matéo</p>
+				<br><p class="texte2"><u>Vice Président :</u> Langlois Favier Léonce</p>
+				<br><p class="texte2"><u>Secrétaire :</u> Jacquemier Ivan</p>
+				<br><p class="texte2"><u>Directrice Artistique :</u> Sanches Rodrigues Apolline</p>
+				<br><p class="texte2"><u>Directeur Technique :</u> Baurens Arthur</p>
+				<br><p class="texte2"><u>Directeur Son :</u> Langlois Favier Léonce</p>
+				<br><p class="texte2"><u>Directeur de la Communication :</u> Prévost Thomas</p>
+				<br><p class="texte2"><u>Scénaristes :</u> Gaumer Vladimir - Monkam Matéo</p>
+				<br><p class="texte2"><u>Game designer :</u> Gaumer Vladimir</p>
+				<br><p class="texte2"><u>Développeurs :</u> Baurens Arthur - Charpentier Cédric - Lagié Marin - Mouchel Noé</p>
+				<br><p class="texte2"><u>Graphistes :</u> Bartholome Sarah - Chautard Noémie - Echarpour Daphnée - Hoarau Audrey - Lagrange Clémentine - Leriche Shanïa - Oubykin Lisa - Parzych Aurore - Sanches Rodrigues Apolline - Spinelle - Staruch Daphné - Zadoroznyj Lia - Zahim Nadir</p>
+				<br><p class="texte2"><u>Sound designers :</u> Depaule Mathis - Dupont Baptiste - Langlois Favier Léonce</p>
+			</div>
+			<div id="emp" class="contenu">
+				<center>
+					<img class="membre" src="images/membre.png">
+					<br><p class="texte2">Le Membre du mois est… <u>Bastin Emma</u> ! Félicitation à elle !</p>
+				</center>
+			</div>
+
+			<script>
+				function openCity(evt, cityName) {
+  				var i, contenu, ctg;
+
+  				contenu = document.getElementsByClassName("contenu");
+  				for (i = 0; i < contenu.length; i++) {
+    				contenu[i].style.display = "none";
+  				}
+
+  				ctg = document.getElementsByClassName("ctg");
+  				for (i = 0; i < ctg.length; i++) {
+    				ctg[i].className = ctg[i].className.replace(" active", "");
+  				}
+
+  				document.getElementById(cityName).style.display = "block";
+  					evt.currentTarget.className += " active";
+				}
+
+				document.getElementById("auto").click();
+			</script>
+
+			<a href="javascript:history.go(-1)">
+				<img id="sortir" src="images/retour.png">
+			</a>
+		</center>
+	</body>

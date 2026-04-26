@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Katelo - Le Secret des Machines</title>
+		<meta charset="utf-8">
+		<link rel="stylesheet" href="../../../style.css">
+		<link rel="icon" type="image/png" href="../../images/logo.png"/>
+	</head>
+	<body>
+		<center>
+			<div id="menu">
+				<ul>
+					<li><a class="c_i" href="../../../accueil/identification.html">Connexion | Inscription</a></li>
+					<li><a class="asso" href="../../../accueil/equipe.html">L'association</a></li>
+					<li><a class="ctc" href="../../../accueil/contacter.html">Nous contacter</a></li>
+				</ul>
+			</div>
+
+			<h1><img class="LSDM_logo" src="images/interfaces/logo.png"></h1>
+
+			<div class="onglets">
+				<button class="ctg" onclick="openCity(event, 'r_p')" id="auto" >
+					<h2 class="titre">Résumé du projet</h2>
+				</button>
+				<button class="ctg" onclick="openCity(event, 'syn')">
+					<h2 class="titre">Synopsis</h2>
+				</button>
+				<button class="ctg" onclick="openCity(event, 'vrac')">
+					<h2 class="titre">Travaux</h2>
+				</button>
+				<button class="ctg" onclick="openCity(event, 'miss')">
+					<h2 class="titre">Missives</h2>
+				</button>
+			</div>
+
+			<div id="r_p" class="contenu">
+				<br><p class="texte2">Katelo - Le Secret des Machines est à la fois un RPG 2D à la 3ème personne et un Visual Novel de style Steampunk - Fantasy.
+				<br><p class="texte2">Le jeu se jouera sur Pc, mais seras néanmoins déconseillé aux moins de seize ans. Conçus à l’aide d'Unreal Engine 4, il se jouera en solo.</p>
+			</div>
+			<div id="syn" class="contenu">
+				<br><p class="texte2">Sur l’île de Peukfoo vit un jeune garçon du nom de Katelo. Son paisible quotidien est bouleversé le jour où son grand-père lui apprend qu'il court un grand danger. Zerlock, un puissant être vaincu il y a plus d'un demi siècle, peut refaire surface à n’importe quel moment.
+				<br><p class="texte2">Pour sauver les siens, Katelo entame alors un grand voyage dans le but de sauver son monde. Seulement, ce monde dans lequel il a toujours vécu se révèle être bien différent de l’image qu’il s’en faisait…</p>
+			</div>
+			<div id="vrac" class="contenu">
+				<br><p class="texte2"><u>Graphiques :</u></p>
+				<img class="galerie" src="images/vrac/graphiques/katelo.png">
+				<img class="galerie" src="images/vrac/graphiques/zerlock.png">
+				<img class="galerie" src="images/vrac/graphiques/fichays.png">
+				<img class="galerie" src="images/vrac/graphiques/wiroyer.png">
+				<img class="galerie" src="images/vrac/graphiques/tozyref.png">
+				<img class="galerie" src="images/vrac/graphiques/nekarr_kkaby.png">
+				<img class="galerie" src="images/vrac/graphiques/carrelage_noir.png">
+				<img class="galerie" src="images/vrac/graphiques/carrelage_rouge.png">
+				<img class="galerie" src="images/vrac/graphiques/plancher.png">
+				<img class="galerie" src="images/vrac/graphiques/sceau.png">
+				<img class="galerie" src="images/vrac/graphiques/maison_katelo.png">
+				<img class="galerie" src="images/vrac/graphiques/stimissy.png">
+				<img class="galerie" src="images/vrac/graphiques/molluskancy.png">
+				<img class="galerie" src="images/vrac/graphiques/volkobil.png">
+				<img class="galerie" src="images/vrac/graphiques/gollemantery.png">
+				<img class="galerie" src="images/vrac/graphiques/yamazuppet.png">
+				<img class="galerie" src="images/vrac/graphiques/onb_kan.png">
+				<img class="galerie" src="images/vrac/graphiques/wozorfoz.png">
+				<img class="galerie" src="images/vrac/graphiques/aeronef.png">
+				<img class="galerie" src="images/vrac/graphiques/lassungand.png">
+				<img class="galerie" src="images/vrac/graphiques/bangdorn.png">
+				<img class="galerie" src="images/vrac/graphiques/macydrun.png">
+				<img class="galerie" src="images/vrac/graphiques/galdurekis.png">
+				<img class="galerie" src="images/vrac/graphiques/gryfenrir.png">
+				<img class="galerie" src="images/vrac/graphiques/grappursti.png">
+
+				<br><p class="texte2"><u>Musicaux :</u></p>
+					<p class="texte2">Écran titre : <audio controls><source src="sonores/cinematiques/ecran_titre.mp3"></audio></p>
+					<p class="texte2">Wôzorfôz : <audio controls><source src="sonores/cinematiques/wozorfoz.mp3"></audio></p>
+					<p class="texte2">Maisons : <audio controls><source src="sonores/environnement/maisons.mp3"></audio></p>
+					<p class="texte2">Usine Skjold : <audio controls><source src="sonores/environnement/peukfoo/stimissy/skjold.mp3"></audio></p>
+					<p class="texte2">Plage de Stimissy : <audio controls><source src="sonores/environnement/peukfoo/stimissy/plage.mp3"></audio></p>
+					<p class="texte2">Cité de Molluskancy : <audio controls><source src="sonores/environnement/peukfoo/molluskancy/ville.mp3"></audio></p>
+					<p class="texte2">Grottes glaciales des réfugiés : <audio controls><source src="sonores/environnement/peukfoo/molluskancy/grottes.mp3"></audio></p>
+					<p class="texte2">Palais de Nekarr-Kkaby : <audio controls><source src="sonores/environnement/peukfoo/molluskancy/palais.mp3"></audio></p>
+					<p class="texte2">Ctopaeslon : <audio controls><source src="sonores/environnement/peukfoo/molluskancy/ctopaeslon.mp3"></audio></p>
+					<p class="texte2">Royaume de Volkobil <audio controls><source src="sonores/environnement/peukfoo/volkobil/ville.mp3"></audio></p>
+					<p class="texte2">Galeries de Gollémantéry : <audio controls><source src="sonores/environnement/peukfoo/gollemantery/galeries.mp3"></audio></p>
+					<p class="texte2">Marais de Yamazuppet : <audio controls><source src="sonores/environnement/peukfoo/yamazuppet/marais.mp3"></audio></p>
+			</div>
+			<div id="miss" class="contenu">
+				<div>
+					<br><p class="texte2"><u>Missive du Bonheur n°6 :</u> Un peu de technique</p>
+					<br><p class="texte2">Bonjour bonsoir à tous, c'est un plaisir de vous retrouver aujourd'hui !</p>
+					<br><p class="texte2">Aujourd’hui une missive qui sera encore plus courte que la précédente (j’ai l’impression de dire ça à chaque fois --’) et pour cause : le bac approche et nombre de nos membres sont encore au lycée.</p>
+					<br><p class="texte2">Nous ne sommes pas à l'arrêt pour autant ! Comme dis dans la missive n°4, nous développons actuellement deux systèmes en parallèle :</p>
+					<br><p class="texte2">Tout d’abord, celui des déplacement et collisions que vous pouvez observer ci dessous (ne faites pas attention à l’aspect esthétique, il s’agit d’une map de teste) :</p>
+					<img class="galerie" src="images/missives/30_05_21_1.gif">
+					<br><p class="texte2">Dans le même temps le système de combat a été considérablement amélioré et même si là encore, l’esthétique n’a pas été travaillé, il est maintenant fonctionnel et ressemble à… ça :</p>
+					<img class="galerie" src="images/missives/30_05_21_2.gif">
+					<br><p class="texte2">Certes c’est moche, mais pas de panique, Noémie travaille à rendre ça plus joli.</p>
+					<br><p class="texte2">Sur ce, je vous laisse pour aujourd'hui, et vous donne rendez-vous dans 10 jours pour la prochaine Missive du Bonheur ! Bisous à tous et toutes :D</p>
+					<br><p class="texte2">------------------------------------------------------------------</p>
+				</div>
+				<div>
+					<br><p class="texte2"><u>Missive du Bonheur n°5 :</u> Les sprites sheets c'est long !</p>
+					<br><p class="texte2">Bonjour bonsoir à tous, c'est un plaisir de vous retrouver aujourd'hui !</p>
+					<br><p class="texte2">Je vous annonce aujourd'hui une missive plus courte que la précédente, mais qui n'en est pas moins riche de contenu ! En effet, nous avons pu avancer correctement niveau graphique, et malgré un petit retard par rapport aux estimations niveau programmation, nous avons plus ou moins tenu les objectifs.</p>
+					<br><p class="texte2">Tout d'abord, voici le sprite sheet de Katelo (le personnage principal) dont nous vous parlions la dernière fois :</p>
+					<img class="galerie" src="images/missives/20_05_21_2.png">
+					<br><p class="texte2">Comme vous pouvez le voir, il n'est pas fini. Apolline, notre directrice artistique, travaille dessus actuellement, avec l'aide de Noémie et d'Emma ! Cette dernière s'est hélas cassée le bras, nous lui souhaitons bien sûr un bon rétablissement. Nous pouvons également souhaiter la bienvenue à Sarah, notre nouvelle graphiste ! Elle va principalement s'occuper des décors des cinématiques.</p>
+					<br><p class="texte2">Enfin, nous avons entamé un second sprite sheet ne servant, celui-ci, qu'aux phases de combats. Grâce au travail de Nadir, Appoline a pu le mettre au propre :</p>
+					<img class="galerie" src="images/missives/20_05_21_1.png">
+					<br><p class="texte2">Sur ce, je vous laisse pour aujourd'hui, et vous donne rendez-vous dans 10 jours pour la prochaine Missive du Bonheur ! Bisous à tous et toutes :D</p>
+					<br><p class="texte2">------------------------------------------------------------------</p>
+				</div>
+				<div>
+					<br><p class="texte2"><u>Missive du Bonheur n°4 :</u> Mais que s'est-il passé ?</p>
+					<br><p class="texte2">Bonjour bonsoir à tous, c'est un plaisir de vous retrouver aujourd'hui !</p>
+					<br><p class="texte2">Sans plus attendre nous allons répondre à la question qui est sur toutes les lèvres : <b><i>Pourquoi ce silence ?</i></b> Il y a une raison à tout cela et elle est bien malheureuse : Nous avons dû reprendre le projet à 0. Et ce pour 2 raisons :</p>
+					<br><p class="texte2">Tout d'abord, le projet initial était bien trop ambitieux et pataugeait depuis plusieurs années déjà sans résultat concluant. Nous avons donc dû y remédier, et pour cela nous avons revu les bases mêmes du jeu. Le changement principale est d’être passé d’un jeu en 3D à un jeu en 2D, avec des phases de dialogues présentées comme un <b><i>visual novel</i></b>. Si nous avons fait ces modifications il y a une deuxième raison :</p>
+					<br><p class="texte2">Est sorti en cette fin d’année le jeu <b><i>Oceanhorn 2</i></b>, un jeu qui ressemblait trait pour trait à notre projet. Nous ne voulions pas sortir un clone de ce jeu (d’autant plus que nous avons beaucoup moins de moyen donc nous aurions la certitude de rester dans l’ombre d’<b><i>Oceanhorn 2</i></b>), c’est ce qui nous a poussé à reprendre notre projet depuis le début. En revanche, l’univers, le scénario, bref tout ce qui touche au lore et à la trame narrative reste identique.</p>
+					<br><p class="texte2">Pour finir sur une note un peu plus joyeuse, nous sommes en pleine animation du personnage principal (un sprite sheet c’est long à faire !), et nous développons parallèlement à ça le système de combat, de déplacement et de collision. Nous espérons pouvoir vous montrer des résultats très bientôt (sur ce site ou notre discord), en attendant je vous remercie au nom de toute l’équipe de la patience dont vous faites preuve !</p>
+					<br><p class="texte2">Merci à tous et toutes, et à très vite !</p>
+				</div>
+			</div>
+
+			<script>
+				function openCity(evt, cityName) {
+  				var i, contenu, ctg;
+
+  				contenu = document.getElementsByClassName("contenu");
+  				for (i = 0; i < contenu.length; i++) {
+    				contenu[i].style.display = "none";
+  				}
+
+  				ctg = document.getElementsByClassName("ctg");
+  				for (i = 0; i < ctg.length; i++) {
+    				ctg[i].className = ctg[i].className.replace(" active", "");
+  				}
+
+  				document.getElementById(cityName).style.display = "block";
+  					evt.currentTarget.className += " active";
+				}
+
+				document.getElementById("auto").click();
+			</script>
+
+			<a href="javascript:history.go(-1)">
+				<img id="sortir" src="images/interfaces/retour.png">
+			</a>
+		</center>
+	</body>
